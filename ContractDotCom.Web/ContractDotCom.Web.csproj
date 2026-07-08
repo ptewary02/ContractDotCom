@@ -1,10 +1,11 @@
-<Project Sdk="Microsoft.NET.Sdk.Web">
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <RootNamespace>ContractDotCom.Web</RootNamespace>
+    <UserSecretsId>f923093e-80a6-4b3b-8e2c-2cece099e72a</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>
