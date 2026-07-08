@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Contract.com CET</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a class="brand" asp-controller="CET" asp-action="ListAllEmployee">Contract.com</a>
+            @if (Context.Session.GetString("UserEmail") is not null)
+            {
+                <div class="nav-links">
+                    <a asp-controller="CET" asp-action="ListAllEmployee">Employees</a>
+                    <a asp-controller="CET" asp-action="AddEmployee">Add Employee</a>
+                    <a asp-controller="User" asp-action="UpdateProfile">Profile</a>
+                    <span class="nav-user">@Context.Session.GetString("UserEmail")</span>
+                    <a asp-controller="User" asp-action="Logout">Logout</a>
+                </div>
+            }
+        </nav>
+    </header>
+
+    <main class="container">
+        @if (TempData["Message"] is not null)
+        {
+            <div class="alert alert-success">@TempData["Message"]</div>
+        }
+        @if (TempData["Error"] is not null)
+        {
+            <div class="alert alert-error">@TempData["Error"]</div>
+        }
+        @RenderBody()
+    </main>
+
+    <footer>
+        <p>&copy; @DateTime.Now.Year Contract.com</p>
+    </footer>
+</body>
+</html>

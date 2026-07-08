@@ -1,0 +1,22 @@
+@model EmployeeDetailsViewModel
+@{
+    ViewData["Title"] = "Employee Details";
+}
+
+<h1>Employee Details</h1>
+
+<dl class="detail-list">
+    <dt>Full Name</dt><dd>@Model.Employee_Full_Name</dd>
+    <dt>Address</dt><dd>@Model.Employee_Address</dd>
+    <dt>Phone</dt><dd>@Model.Employee_Phone</dd>
+    <dt>Company</dt><dd>@Model.Employee_Company</dd>
+    <dt>Join Date</dt><dd>@Model.Employee_Join_Date.ToString("dd-MMM-yyyy")</dd>
+    <dt>Experience</dt><dd>@Model.Employee_Experience years</dd>
+    <dt>Career Level</dt><dd>@Model.Employee_Career_Level</dd>
+    <dt>Skill</dt><dd>@Model.Employee_Skill</dd>
+    <dt>Off-Shore Start Date</dt><dd>@Model.Off_Shore_Start_Date.ToString("dd-MMM-yyyy")</dd>
+    <dt>Off-Shore End Date</dt><dd>@Model.Off_Shore_End_Date.ToString("dd-MMM-yyyy")</dd>
+</dl>
+
+<a asp-controller="CET" asp-action="UpdateEmployee" asp-route-empID="@Model.Employee_ID" class="btn btn-primary">Edit</a>
+<a asp-controller="CET" asp-action="ListAllEmployee" class="btn btn-link">Back to list</a>

@@ -1,0 +1,21 @@
+@model EmployeeDetailsViewModel
+@{
+    ViewData["Title"] = "Delete Employee";
+}
+
+<h1>Delete Employee</h1>
+
+<p class="alert alert-error">Are you sure you want to delete this employee? This action cannot be undone.</p>
+
+<dl class="detail-list">
+    <dt>Full Name</dt><dd>@Model.Employee_Full_Name</dd>
+    <dt>Company</dt><dd>@Model.Employee_Company</dd>
+    <dt>Phone</dt><dd>@Model.Employee_Phone</dd>
+    <dt>Career Level</dt><dd>@Model.Employee_Career_Level</dd>
+</dl>
+
+<form asp-controller="CET" asp-action="DeleteEmployeeConfirm" method="post">
+    <input type="hidden" name="empID" value="@Model.Employee_ID" />
+    <button type="submit" class="btn btn-danger">Delete</button>
+    <a asp-controller="CET" asp-action="ListAllEmployee" class="btn btn-link">Cancel</a>
+</form>

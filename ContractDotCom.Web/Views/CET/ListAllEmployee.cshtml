@@ -1,0 +1,50 @@
+@model EmployeeSearchViewModel
+@{
+    ViewData["Title"] = "Employees";
+}
+
+<h1>All Employee Details</h1>
+
+<form asp-controller="CET" asp-action="ListAllEmployee" method="get" class="search-bar">
+    <input type="text" name="searchName" value="@Model.SearchName" placeholder="Search by employee name" class="form-control" />
+    <input type="text" name="searchCompany" value="@Model.SearchCompany" placeholder="Search by company name" class="form-control" />
+    <button type="submit" class="btn btn-primary">Search</button>
+    <a asp-controller="CET" asp-action="ListAllEmployee" class="btn btn-link">Clear</a>
+    <a asp-controller="CET" asp-action="AddEmployee" class="btn btn-secondary" style="margin-left:auto;">+ Add Employee</a>
+</form>
+
+<table class="data-table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Company</th>
+            <th>Phone</th>
+            <th>Career Level</th>
+            <th>Experience</th>
+            <th>Join Date</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (!Model.Results.Any())
+        {
+            <tr><td colspan="7" class="empty-row">No employees found.</td></tr>
+        }
+        @foreach (var emp in Model.Results)
+        {
+            <tr>
+                <td>@emp.Employee_Full_Name</td>
+                <td>@emp.Employee_Company</td>
+                <td>@emp.Employee_Phone</td>
+                <td>@emp.Employee_Career_Level</td>
+                <td>@emp.Employee_Experience</td>
+                <td>@emp.Employee_Join_Date.ToString("dd-MMM-yyyy")</td>
+                <td class="actions">
+                    <a asp-controller="CET" asp-action="DetailsEmployee" asp-route-empID="@emp.Employee_ID">View</a>
+                    <a asp-controller="CET" asp-action="UpdateEmployee" asp-route-empID="@emp.Employee_ID">Edit</a>
+                    <a asp-controller="CET" asp-action="DeleteEmployee" asp-route-empID="@emp.Employee_ID" class="text-danger">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

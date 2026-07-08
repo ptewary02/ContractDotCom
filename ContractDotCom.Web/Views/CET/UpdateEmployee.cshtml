@@ -1,0 +1,74 @@
+@model EmployeeDetailsViewModel
+@{
+    ViewData["Title"] = "Update Employee";
+}
+
+<h1>Update Employee</h1>
+
+<form asp-controller="CET" asp-action="UpdateEmployee" method="post" class="form-card">
+    <div asp-validation-summary="ModelOnly" class="alert alert-error"></div>
+    <input type="hidden" asp-for="Employee_ID" />
+
+    <div class="form-group">
+        <label asp-for="Employee_Full_Name"></label>
+        <input asp-for="Employee_Full_Name" class="form-control" />
+        <span asp-validation-for="Employee_Full_Name" class="field-error"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Employee_Address"></label>
+        <input asp-for="Employee_Address" class="form-control" />
+        <span asp-validation-for="Employee_Address" class="field-error"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Employee_Phone"></label>
+        <input asp-for="Employee_Phone" class="form-control" />
+        <span asp-validation-for="Employee_Phone" class="field-error"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Employee_Company"></label>
+        <input asp-for="Employee_Company" class="form-control" />
+        <span asp-validation-for="Employee_Company" class="field-error"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Employee_Join_Date"></label>
+        <input asp-for="Employee_Join_Date" type="date" class="form-control" />
+        <span asp-validation-for="Employee_Join_Date" class="field-error"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Employee_Experience"></label>
+        <input asp-for="Employee_Experience" type="number" step="0.1" class="form-control" />
+        <span asp-validation-for="Employee_Experience" class="field-error"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Employee_Career_Level"></label>
+        <input asp-for="Employee_Career_Level" class="form-control" />
+        <span asp-validation-for="Employee_Career_Level" class="field-error"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Employee_Skill"></label>
+        <input asp-for="Employee_Skill" class="form-control" />
+        <span asp-validation-for="Employee_Skill" class="field-error"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Off_Shore_Start_Date"></label>
+        <input asp-for="Off_Shore_Start_Date" type="date" class="form-control" />
+        <span asp-validation-for="Off_Shore_Start_Date" class="field-error"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Off_Shore_End_Date"></label>
+        <input asp-for="Off_Shore_End_Date" type="date" class="form-control" />
+        <span asp-validation-for="Off_Shore_End_Date" class="field-error"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save</button>
+    <a asp-controller="CET" asp-action="ListAllEmployee" class="btn btn-link">Back to list</a>
+</form>
