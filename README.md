@@ -65,3 +65,4 @@ ContractDotCom/
 - No client-side bundling is set up — `wwwroot/css/site.css` is hand-written, framework-free CSS.
 - The `RequireLoginAttribute` filter protects all of `CETController`; add `[AllowAnonymous]`-style
   exceptions there if you need public read-only views later.
+# ContractDotCom
