@@ -4,7 +4,7 @@ Contract Employee Tracker (CET) is a web-based employee management application d
 The system provides a centralized platform for maintaining employee data, authenticating users, searching employees, updating information, and securely managing records through role-based access using session management.
 The application was developed using ASP.NET Core MVC architecture, Entity Framework Core, and SQL Server database.
 
-
+```
 Technology Stack
 •	ASP.NET Core MVC (.NET 8)
 •	C#
@@ -18,7 +18,7 @@ Technology Stack
 •	Session Management
 •	Repository Pattern
 •	Multi-Layer Architecture
-
+```
 
 
 
