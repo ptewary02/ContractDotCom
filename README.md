@@ -1,7 +1,9 @@
 # Contract.com — Contract Employee Tracker (CET)
 
 Contract Employee Tracker (CET) is a web-based employee management application developed for organizations that hire and manage contract employees across multiple client companies.
+
 The system provides a centralized platform for maintaining employee data, authenticating users, searching employees, updating information, and securely managing records through role-based access using session management.
+
 The application was developed using ASP.NET Core MVC architecture, Entity Framework Core, and SQL Server database.
 
 ```
@@ -77,11 +79,5 @@ ContractDotCom/
 | Stored procedure for search | `Database/CETDB_Schema.sql` → `dbo.usp_SearchEmployee`, called via `FromSqlRaw` |
 | Logout clears session | `UserController.Logout` |
 
-## Notes / next steps if you want to extend it
 
-- Passwords are stored in plain text to match the spec's simple `varchar(50)` column; for anything
-  beyond a class exercise, hash them (e.g. with `Microsoft.AspNetCore.Identity.PasswordHasher`).
-- No client-side bundling is set up — `wwwroot/css/site.css` is hand-written, framework-free CSS.
-- The `RequireLoginAttribute` filter protects all of `CETController`; add `[AllowAnonymous]`-style
-  exceptions there if you need public read-only views later.
 # ContractDotCom
