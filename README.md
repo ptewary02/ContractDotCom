@@ -80,4 +80,14 @@ ContractDotCom/
 | Logout clears session | `UserController.Logout` |
 
 
+1. Login Page <img width="1470" height="801" alt="Login page" src="https://github.com/user-attachments/assets/dc0a8de9-28b1-412f-b5bd-ac6685de5dec" />
+
+2. User Registration Page <img width="1470" height="801" alt="User registration page" src="https://github.com/user-attachments/assets/1007cbd6-03ff-4b3c-a306-72297310b07f" />
+
+3. Employee Details Page <img width="1470" height="801" alt="Employee Details page" src="https://github.com/user-attachments/assets/d3ccf660-72bf-48be-81f2-1d96e2e0885f" />
+
+4. Add Employee Page <img width="1470" height="801" alt="Add Employee page" src="https://github.com/user-attachments/assets/3eea88ef-3752-4e17-9126-522e5d728916" />
+
+
+
 # ContractDotCom
